@@ -1,0 +1,15 @@
+/* Duskwharf Angler page frame: the canvas is the whole game, letterboxed on a dusk backdrop. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; }
+body {
+  background: radial-gradient(120% 90% at 50% 0%, #2b3a63 0%, #17223f 55%, #0b1226 100%);
+  display: flex; align-items: center; justify-content: center;
+  font-family: Georgia, "Times New Roman", serif; overflow: hidden;
+}
+#stage { position: relative; width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; }
+#game-canvas {
+  display: block; width: 100%; height: 100%;
+  border-radius: 10px; box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 214, 150, 0.18);
+  cursor: crosshair; background: #87b7d9;
+}
+#fallback { display: none; color: #ffe9c4; text-align: center; }
